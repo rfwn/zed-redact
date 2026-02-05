@@ -1,0 +1,7 @@
+id = "redact"
+name = "Redact"
+version = "0.0.1"
+schema_version = 1
+authors = ["rfwn <me@stdlib.nl>"]
+description = "A dark monochromatic theme with deep blacks and clinical red accents for maximum focus."
+repository = "https://github.com/rfwn/zed-redact"
